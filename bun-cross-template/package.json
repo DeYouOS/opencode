@@ -1,0 +1,18 @@
+{
+  "name": "bun-cross-template",
+  "version": "1.0.0",
+  "description": "Bun 交叉编译 Windows EXE 模板 - 在 Linux 上打包生成 Windows 可执行文件",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "bun run build.ts",
+    "build:single": "bun run build.ts --single",
+    "dev": "bun run src/index.ts"
+  },
+  "keywords": [
+    "bun",
+    "cross-compile",
+    "exe",
+    "windows"
+  ],
+  "license": "MIT"
+}
